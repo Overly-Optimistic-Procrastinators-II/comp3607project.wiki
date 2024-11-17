@@ -13,3 +13,6 @@
 
 //Create a image folder in repo and place the use-case diagram here.
 
+## Target Audience
+The primary audience for this system are Instructors, Teaching Assistants and Students who are part of a Java programming course.
+
