@@ -1,1 +1,3 @@
-Welcome to the comp3607project wiki!
+# Welcome to the Automated Judge System Wiki
+
+For detailed information about the project, please visit the [Introduction page](Introduction.md).
