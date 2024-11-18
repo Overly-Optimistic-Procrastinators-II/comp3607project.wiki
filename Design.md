@@ -29,7 +29,7 @@ This design pattern provides a way to access the elements of an aggregate object
 
 * **FileParser** - This defines a class which represents the **Concrete Iterator** which implements the **Abstract Iterator**. This defines how the operations are done in the collection to allows for the traversal through filest.
 
-### Observer:
+### MVC / Factory pattern
 //placeholder
 
 ## SOLID Principles
