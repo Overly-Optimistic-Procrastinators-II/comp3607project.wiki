@@ -11,7 +11,7 @@
 * Evaluate the submission against test cases.
 * Generate feedback on the submission.
 
-//Create a image folder in repo and place the use-case diagram here.
+[Use Case Diagram](https://github.com/Overly-Optimistic-Procrastinators-II/comp3607project/blob/Tyrell-Lewis-patch-3/newUseCase_Diag.png)
 
 ## Target Audience
 The primary audience for this system are Instructors, Teaching Assistants and Students who are part of a Java programming course.
