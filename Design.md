@@ -33,8 +33,6 @@ This design pattern provides a way to access the elements of an aggregate object
 * **JudgeSystem** - This defines a class which represents the facade which is composed of subsystems. " A subsystem may become more flexible and easier to reuse in various contexts, but the amount of configuration and boilerplate code it demands from a client grows ever larger. The Facade attempts to fix this problem by providing a shortcut to the most-used features of the subsystem which fit most client requirements." - refactoring guru. Create facades to define entry points to each level of a subsystem. You can reduce coupling between multiple subsystems by requiring them to communicate only through facades.
 * **JudgePortal** - This defines a class which represents the client the Client uses the facade instead of calling the subsystem objects directly, thereby upholding encapsulation and exposes only the functionality required by the client.
 
-### MVC / Factory pattern
-//placeholder
 
 ## SOLID Principles
 ### Single Responsibility Principle (SRP)
