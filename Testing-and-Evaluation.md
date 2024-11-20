@@ -1,7 +1,5 @@
-# Testing and Evaluation
-
-## Test Cases and Suites
-### ChatBotTestSuite
+# Test Cases and Suites
+## ChatBotTestSuite
 * testChatBotConstructor
 * testChatBotOverloadedConstructor
 * testGetChatBotName
@@ -15,13 +13,13 @@
 * testPromptResponse
 * testToString
 
-### ChatBotPlatformTestSuite
+## ChatBotPlatformTestSuite
 * testAddChatBot
 * testGetChatBotList
 * testInteractWithBot
 
-### ChatBotGeneratorTestSuite
-* testGenerateChatBotLowerBound
+## ChatBotGeneratorTestSuite
+* testGenerateChatBotLLMLowerBound
 * testGenerateChatBotLLMUpperBound
 * testGenerateChatBotLLMReturnsLLaMa
 * testGenerateChatBotLLMReturnsMistral7B
@@ -29,7 +27,7 @@
 * testGenerateChatBotLLMReturnsClaude
 * testGenerateChatBotLLMReturnsSolar
 
-### ChatBotSimulationTestSuite
+## ChatBotSimulationTestSuite
 * testChatBotSimulation
 * testCreateChatBotPlatform
 * testAddChatBotToPlatform
@@ -38,5 +36,5 @@
 * testChatBotPlatformGetChatBotListUpdated
 
 
-## Demo Video Link
+# Demo Video Link
 * Place video link here
