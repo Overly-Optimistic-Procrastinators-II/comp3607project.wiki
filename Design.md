@@ -51,4 +51,4 @@ This design pattern is used to hide the complexity of different subsystems while
 
 
 # Class Diagram
-
+![Class Diagram](https://github.com/Overly-Optimistic-Procrastinators-II/comp3607project/blob/documentation/images/ClassDiagram.jpeg)
