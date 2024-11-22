@@ -1,5 +1,5 @@
 # Evolution History
-[f9bd7ff3](https://github.com/Overly-Optimistic-Procrastinators-II/comp3607project/commit/f9bd7ffea1dbfff22edf4b374dd328e9ead2acd3)
+* [f9bd7ff3](https://github.com/Overly-Optimistic-Procrastinators-II/comp3607project/commit/f9bd7ffea1dbfff22edf4b374dd328e9ead2acd3)
 - Added TestContainer, TestObserver, TestReportGenerator, TestResult, TestRunner, TestSubject and TestSuite
 [c2d2895](https://github.com/Overly-Optimistic-Procrastinators-II/comp3607project/commit/c2d289519de166b32e49bf58d62cb6bb62d1f8ea)
 - Added File, FileContainer, FileIterator, FileManager, FileParser and JavaFile
