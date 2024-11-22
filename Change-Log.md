@@ -1,5 +1,4 @@
 # Evolution History
-* Commit History (Maybe insert commit ID and hyperlink it)
-* vscode logs (if available)
+[f9bd7ffea1dbfff22edf4b374dd328e9ead2acd3](https://github.com/Overly-Optimistic-Procrastinators-II/comp3607project/commit/f9bd7ffea1dbfff22edf4b374dd328e9ead2acd3)
 
 
